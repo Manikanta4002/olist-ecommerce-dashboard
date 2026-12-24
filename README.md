@@ -9,7 +9,7 @@ Analyzed 100K+ orders from the Brazilian Olist E-Commerce dataset (2016-2018) to
 
 ## 🛠️ Tools Used
 - **Python:** Data Cleaning
-- **SQL (MySQL):** Database Creation & Data Verification
+- **SQL (MySQL):** Created Fact & Dimension Tables (fct_orders, dim_customers) using JOINs
 - **Power BI:** Dashboard & DAX
 
 ## 📁 Files in this Repo
